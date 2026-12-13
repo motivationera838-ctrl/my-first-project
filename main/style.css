@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #172554;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.navbar h2 span {
+    color: #3985db;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+}
+
+.nav-btn, .primary-btn {
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 550px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tag, .section-heading span {
+    color: #2563eb;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero-content > p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.small-text {
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+.resume-card {
+    background: white;
+    padding: 35px;
+    width: 320px;
+    min-height: 350px;
+    box-shadow: 0 10px 35px #cbd5e1;
+    border-radius: 10px;
+    border-top: 6px solid #2563eb;
+}
+
+.resume-card h2 {
+    margin-bottom: 5px;
+}
+
+.resume-card h3 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.resume-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+/* Sections */
+
+.features, .templates {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+/* Features */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #e2e8f0;
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Templates */
+
+.template-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.template-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #e2e8f0;
+}
+
+.template-preview {
+    height: 260px;
+    padding: 25px;
+    text-align: left;
+    background: #f1f5f9;
+    margin-bottom: 20px;
+}
+
+.template-preview h4 {
+    margin-top: 20px;
+}
+
+.template-preview p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.modern {
+    border-left: 6px solid #2563eb;
+}
+
+.classic {
+    font-family: Georgia, serif;
+    border-top: 5px solid #334155;
+}
+
+.creative {
+    border-left: 6px solid #9333ea;
+    background: #faf5ff;
+}
+
+.template-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* About */
+
+.about {
+    padding: 90px 8%;
+    text-align: center;
+    background: #172554;
+    color: white;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    margin-bottom: 35px;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: white;
+    padding: 35px;
+    color: #64748b;
+    line-height: 2;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .template-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 450px) {
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeForge - CV Builder</title>
+
+    <link rel="stylesheet" href="builder.css">
+    <a href="../main/index.html">Home</a>
+</head>
+<body>
+
+    <!-- Top Navbar -->
+    <header class="topbar">
+        <a href="index.html" class="logo">Resume<span>Forge.</span></a>
+
+        <div class="top-actions">
+            <a href="index.html" class="back-btn">← Home</a>
+            <button id="saveBtn" class="save-btn">Save Resume</button>
+            <button id="downloadBtn" class="download-btn">
+                Download PDF ↓
+            </button>
+        </div>
+    </header>
+
+    <main class="builder-container">
+
+        <!-- LEFT SIDE FORM -->
+        <section class="form-panel">
+
+            <div class="panel-heading">
+                <h1>Build Your Resume</h1>
+                <p>Enter your details and create your professional CV.</p>
+            </div>
+
+            <!-- Template Selection -->
+            <div class="form-section">
+                <h2>Choose Template</h2>
+
+                <select id="templateSelect">
+                    <option value="modern">Modern Template</option>
+                    <option value="classic">Classic Template</option>
+                    <option value="creative">Creative Template</option>
+                </select>
+            </div>
+
+            <!-- Personal Information -->
+            <div class="form-section">
+                <h2>Personal Information</h2>
+
+                <label>Full Name</label>
+                <input type="text" id="fullName" placeholder="Your full name">
+
+                <label>Professional Title</label>
+                <input type="text" id="jobTitle" placeholder="e.g. Web Developer">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="+92 300 1234567">
+
+                <label>Location</label>
+                <input type="text" id="location" placeholder="City, Country">
+
+                <label>LinkedIn Profile</label>
+                <input type="text" id="linkedin" placeholder="LinkedIn URL">
+            </div>
+
+            <!-- Summary -->
+            <div class="form-section">
+                <h2>Professional Summary</h2>
+
+                <textarea id="summary"
+                    placeholder="Write a short introduction about yourself..."></textarea>
+            </div>
+
+            <!-- Education -->
+            <div class="form-section">
+                <h2>Education</h2>
+
+                <label>Degree</label>
+                <input type="text" id="degree" placeholder="BS Computer Science">
+
+                <label>Institute Name</label>
+                <input type="text" id="institute" placeholder="University Name">
+
+                <label>Year</label>
+                <input type="text" id="eduYear" placeholder="2022 - 2026">
+
+                <label>Grade / CGPA</label>
+                <input type="text" id="grade" placeholder="3.5 CGPA">
+            </div>
+
+            <!-- Experience -->
+            <div class="form-section">
+                <h2>Work Experience</h2>
+
+                <label>Job Title</label>
+                <input type="text" id="experienceTitle" placeholder="Frontend Developer">
+
+                <label>Company Name</label>
+                <input type="text" id="company" placeholder="Company Name">
+
+                <label>Duration</label>
+                <input type="text" id="duration" placeholder="2024 - Present">
+
+                <label>Responsibilities</label>
+                <textarea id="responsibilities"
+                    placeholder="Describe your responsibilities..."></textarea>
+            </div>
+
+            <!-- Skills -->
+            <div class="form-section">
+                <h2>Skills</h2>
+
+                <label>Your Skills</label>
+                <textarea id="skills"
+                    placeholder="HTML, CSS, JavaScript, Communication"></textarea>
+                <small>Separate skills with commas.</small>
+            </div>
+
+            <!-- Projects -->
+            <div class="form-section">
+                <h2>Projects</h2>
+
+                <label>Project Name</label>
+                <input type="text" id="projectName" placeholder="Resume Builder">
+
+                <label>Project Description</label>
+                <textarea id="projectDescription"
+                    placeholder="Describe your project..."></textarea>
+            </div>
+
+            <!-- Certifications -->
+            <div class="form-section">
+                <h2>Certifications</h2>
+
+                <input type="text" id="certification"
+                    placeholder="e.g. Web Development Certificate">
+            </div>
+
+            <button class="save-btn full-btn" id="saveBtnBottom">
+                Save My Resume
+            </button>
+
+        </section>
+
+        <!-- RIGHT SIDE PREVIEW -->
+        <section class="preview-panel">
+
+            <div class="preview-heading">
+                <div>
+                    <h2>Live Preview</h2>
+                    <p>Your resume updates automatically.</p>
+                </div>
+                <span class="live-label">● LIVE</span>
+            </div>
+
+            <div class="resume-paper modern" id="resume-preview">
+
+                <div class="resume-header">
+                    <h1 id="previewName">Your Name</h1>
+                    <h3 id="previewTitle">Professional Title</h3>
+
+                    <div class="contact-info">
+                        <span id="previewEmail">Email Address</span>
+                        <span id="previewPhone">Phone Number</span>
+                        <span id="previewLocation">Location</span>
+                    </div>
+
+                    <p id="previewLinkedin"></p>
+                </div>
+
+                <div class="resume-content">
+
+                    <div class="resume-section" id="summarySection">
+                        <h2>Professional Summary</h2>
+                        <p id="previewSummary">Your professional summary will appear here.</p>
+                    </div>
+
+                    <div class="resume-section" id="educationSection">
+                        <h2>Education</h2>
+                        <h3 id="previewDegree">Your Degree</h3>
+                        <p id="previewInstitute">Institute Name</p>
+                        <p id="previewEduYear"></p>
+                        <p id="previewGrade"></p>
+                    </div>
+
+                    <div class="resume-section" id="experienceSection">
+                        <h2>Work Experience</h2>
+                        <h3 id="previewExperienceTitle">Job Title</h3>
+                        <p id="previewCompany">Company Name</p>
+                        <p id="previewDuration"></p>
+                        <p id="previewResponsibilities"></p>
+                    </div>
+
+                    <div class="resume-section" id="skillsSection">
+                        <h2>Skills</h2>
+                        <div id="previewSkills" class="skills-list">
+                            Your skills will appear here.
+                        </div>
+                    </div>
+
+                    <div class="resume-section" id="projectSection">
+                        <h2>Projects</h2>
+                        <h3 id="previewProjectName">Project Name</h3>
+                        <p id="previewProjectDescription"></p>
+                    </div>
+
+                    <div class="resume-section" id="certificationSection">
+                        <h2>Certifications</h2>
+                        <p id="previewCertification"></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ATS Score -->
+            <div class="ats-card">
+                <h2>Resume Strength</h2>
+
+                <div class="score-row">
+                    <strong id="atsScore">0%</strong>
+                    <span>Completeness Score</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="atsMessage">Start filling your resume to see your score.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <script src="builder.js"></script>
+
+</body>
+</html>
